@@ -1,0 +1,50 @@
+
+--- Testing Standard Visual Agent ---
+WS EVENT -> status: running, step: Executing: Find login button, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 1/3 — RetryError[<Future at 0x2c73c60fc50 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Executing: Find login button, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 2/3 — RetryError[<Future at 0x2c73c63ecd0 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Executing: Find login button, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 3/3 — RetryError[<Future at 0x2c73c648f50 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: failed, step: Failed after 3 retries: RetryError[<Future at 0x2c73c648f50 state=finished raised ConnectError>], metadata: None
+Visual Agent Result: {'status': 'failed', 'agent_id': '1660cf02-f5a9-484d-a738-34a02496f654', 'error': 'RetryError[<Future at 0x2c73c648f50 state=finished raised ConnectError>]'}
+
+--- Testing Speculative Execution ---
+WS EVENT -> status: running, step: Speculating path: branch_A, metadata: {'step_type': 'speculate', 'branch_id': 'branch_A', 'agent_id': 'c677b246-f782-43a5-8324-5f9f883eba6f', 'name': 'SpeculativeLogin [branch_A]'}
+WS EVENT -> status: running, step: Speculating path: branch_B, metadata: {'step_type': 'speculate', 'branch_id': 'branch_B', 'agent_id': '7b9f9295-1422-41a6-beac-c9ffbf3d7553', 'name': 'SpeculativeLogin [branch_B]'}
+WS EVENT -> status: running, step: Speculating path: branch_C, metadata: {'step_type': 'speculate', 'branch_id': 'branch_C', 'agent_id': '4d01544e-be68-4053-8c4d-d360c0e6ca6f', 'name': 'SpeculativeLogin [branch_C]'}
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 1/3 — RetryError[<Future at 0x2c73c651fd0 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 1/3 — RetryError[<Future at 0x2c73c652750 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 1/3 — RetryError[<Future at 0x2c73c652f10 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 2/3 — RetryError[<Future at 0x2c73c658550 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 2/3 — RetryError[<Future at 0x2c73c658210 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 2/3 — RetryError[<Future at 0x2c73c659410 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Executing: Ambiguous Login Step, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Opening https://example.com, metadata: None
+WS EVENT -> status: running, step: Retry 3/3 — RetryError[<Future at 0x2c73c64bed0 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: failed, step: Failed after 3 retries: RetryError[<Future at 0x2c73c64bed0 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 3/3 — RetryError[<Future at 0x2c73c64a910 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: failed, step: Failed after 3 retries: RetryError[<Future at 0x2c73c64a910 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: running, step: Retry 3/3 — RetryError[<Future at 0x2c73c63dbd0 state=finished raised ConnectError>], metadata: None
+WS EVENT -> status: failed, step: Failed after 3 retries: RetryError[<Future at 0x2c73c63dbd0 state=finished raised ConnectError>], metadata: None
+
+Speculative Result: {'status': 'failed', 'error': 'All speculative branches failed.'}

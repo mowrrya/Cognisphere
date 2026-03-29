@@ -1,0 +1,1401 @@
+﻿python : 
+OPENAI_API_KEY not 
+set for 
+RecoveryEngine. LLM 
+recovery will be 
+limited.
+At line:1 char:28
++ ... 
+NPATH="backend"; 
+python backend/test_re
+covery.py 2> 
+error.log; type e ...
++                     
+ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (OPENAI_API   
+ _KEY ...ill be li    
+mited.:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:671
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 671, in 
+execute
+    self.update_status
+("running", "Opening 
+browser session...", 
+5)
+  self.update_status("
+running", "Opening 
+browser session...", 
+5)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:675
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 675, in 
+execute
+    self.update_status
+("running", 
+f"Navigating to 
+{target_url}...", 15)
+  self.update_status("
+running", 
+f"Navigating to 
+{target_url}...", 15)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:685
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 685, in 
+execute
+    
+self.update_status(
+  self.update_status(
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:720
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 720, in 
+execute
+    self.update_status
+("running", 
+"Capturing final 
+state...", 95)
+  self.update_status("
+running", "Capturing 
+final state...", 95)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:723
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 723, in 
+execute
+    self.update_status
+("completed", 
+"Interaction 
+completed", 100)
+  self.update_status("
+completed", 
+"Interaction 
+completed", 100)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+EC:\Users\mowrrya\OneD
+rive\Desktop\Hackathon
+\cognisphere\backend\a
+gents\base_agent.py:67
+1: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 671, in 
+execute
+    self.update_status
+("running", "Opening 
+browser session...", 
+5)
+  self.update_status("
+running", "Opening 
+browser session...", 
+5)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:675
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 675, in 
+execute
+    self.update_status
+("running", 
+f"Navigating to 
+{target_url}...", 15)
+  self.update_status("
+running", 
+f"Navigating to 
+{target_url}...", 15)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:685
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 685, in 
+execute
+    
+self.update_status(
+  self.update_status(
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:720
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 720, in 
+execute
+    self.update_status
+("running", 
+"Capturing final 
+state...", 95)
+  self.update_status("
+running", "Capturing 
+final state...", 95)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+C:\Users\mowrrya\OneDr
+ive\Desktop\Hackathon\
+cognisphere\backend\ag
+ents\base_agent.py:723
+: RuntimeWarning: 
+coroutine 'BaseAgent.u
+pdate_status' was 
+never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 723, in 
+execute
+    self.update_status
+("completed", 
+"Interaction 
+completed", 100)
+  self.update_status("
+completed", 
+"Interaction 
+completed", 100)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+Executing <Task 
+finished 
+name='Task-7' coro=<Te
+stAutonomousRecovery.t
+est_recovery_scroll() 
+done, defined at C:\Us
+ers\mowrrya\AppData\Lo
+cal\Programs\Python\Py
+thon311\Lib\unittest\m
+ock.py:1387> exception
+=AssertionError("expec
+ted call not 
+found.\nExpected: 
+scroll_page('down')\n 
+ Actual: not 
+called.") created at C
+:\Users\mowrrya\AppDat
+a\Local\Programs\Pytho
+n\Python311\Lib\asynci
+o\runners.py:100> 
+took 7.234 seconds
+F
+======================
+======================
+======================
+====
+ERROR: test_recovery_a
+lternate_selector (__m
+ain__.TestAutonomousRe
+covery.test_recovery_a
+lternate_selector)
+Test that agent tries 
+an alternate selector 
+if suggested.
+----------------------
+----------------------
+----------------------
+----
+Traceback (most 
+recent call last):
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 90, in 
+_callTestMethod
+    if self._callMaybe
+Async(method) is not 
+None:
+       ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 654, in 
+run_until_complete
+    return 
+future.result()
+           
+^^^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 69, in test_re
+covery_alternate_selec
+tor
+    args, kwargs = sel
+f.mock_client.click_el
+ement.call_args_list[1
+]
+                   ~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~^^
+^
+IndexError: list 
+index out of range
+
+======================
+======================
+======================
+====
+FAIL: 
+test_recovery_scroll (
+__main__.TestAutonomou
+sRecovery.test_recover
+y_scroll)
+Test that agent 
+scrolls down if 
+recovery engine 
+suggests it.
+----------------------
+----------------------
+----------------------
+----
+Traceback (most 
+recent call last):
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 90, in 
+_callTestMethod
+    if self._callMaybe
+Async(method) is not 
+None:
+       ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\async_case
+.py", line 112, in 
+_callMaybeAsync
+    return self._async
+ioRunner.run(
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\runners.py"
+, line 118, in run
+    return self._loop.
+run_until_complete(tas
+k)
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 654, in 
+run_until_complete
+    return 
+future.result()
+           
+^^^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 39, in 
+test_recovery_scroll
+    self.mock_client.s
+croll_page.assert_call
+ed_with("down") # 
+Verified scroll 
+happened
+    ^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 930, in 
+assert_called_with
+    raise AssertionErr
+or(error_message)
+AssertionError: 
+expected call not 
+found.
+Expected: 
+scroll_page('down')
+  Actual: not called.
+
+----------------------
+----------------------
+----------------------
+----
+Ran 2 tests in 7.901s
+
+FAILED (failures=1, 
+errors=1)
+sys:1: 
+RuntimeWarning: 
+coroutine 'AsyncMockMi
+xin._execute_mock_call
+' was never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 35, in 
+test_recovery_scroll
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 728, in 
+execute
+    "screenshot": scre
+enshot.get("data", 
+""),
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1124, in __call__
+    return self._mock_
+call(*args, **kwargs)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1128, in 
+_mock_call
+    return self._execu
+te_mock_call(*args, 
+**kwargs)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+sys:1: 
+RuntimeWarning: 
+coroutine 'AsyncMockMi
+xin._execute_mock_call
+' was never awaited
+Coroutine created at 
+(most recent call 
+last)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 641, in 
+run_until_complete
+    self.run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\windows_eve
+nts.py", line 321, in 
+run_forever
+    
+super().run_forever()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 608, in 
+run_forever
+    self._run_once()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\base_events
+.py", line 1928, in 
+_run_once
+    handle._run()
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\asyncio\events.py",
+ line 84, in _run
+    self._context.run(
+self._callback, 
+*self._args)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1392, in patched
+    return await 
+func(*newargs, 
+**newkeywargs)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\test_recovery.py
+", line 64, in test_re
+covery_alternate_selec
+tor
+    result = await sel
+f.agent.execute(task)
+  File "C:\Users\mowrr
+ya\OneDrive\Desktop\Ha
+ckathon\cognisphere\ba
+ckend\agents\base_agen
+t.py", line 728, in 
+execute
+    "screenshot": scre
+enshot.get("data", 
+""),
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1124, in __call__
+    return self._mock_
+call(*args, **kwargs)
+  File "C:\Users\mowrr
+ya\AppData\Local\Progr
+ams\Python\Python311\L
+ib\unittest\mock.py", 
+line 1128, in 
+_mock_call
+    return self._execu
+te_mock_call(*args, 
+**kwargs)
+RuntimeWarning: 
+Enable tracemalloc to 
+get the object 
+allocation traceback
+
